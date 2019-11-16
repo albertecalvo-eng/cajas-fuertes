@@ -1,0 +1,190 @@
+# README
+
+## Para qué es este repo?
+
+Este repo describe una serie de especificaciones para la administración y configuración de un servidor Apache y los recursos que éste debe servir. 
+
+## Concreciones sobre especificaciones
+
+Instala un servidor Apache2 en una máquina virtual Ubuntu Server `16.05`. Copia los ficheros de este repo que necesites en tu máquina virtual según especificaciones. Copia los ficheros de tu máquina virtual conforme los vayas creando/modificando a este repo para que sea posible su comprobación.
+
+### Primer ejercicio
+
+En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
+
+```
+.
+└── var
+    └── www
+        └── html
+            ├── index.html
+            ├── indice.html
+            └── personal
+                ├── alumnos.html
+                └── profesores.html
+```
+
+* Configura Apache2 para que sirva estos ficheros. Comprueba que funciona correctamente abriendo el navegador desde tu máquina cliente y establece conexiones con cada uno de los arquivos (`http://<IP_MAQ_VIRT>/<nombreArchivo>`). Prueba también a acceder a la IP del servidor sin indicar ningún arquivo (`http://<IP_MAQ_VIRT>/`).
+
+* Haz las modificaciones adecuadas para que se sirva por defecto el archivo `indice.html` en lugar de `index.html`
+
+* Haz las modificaciones que sean necesarias para que en el directorio personal no se muestre el listado de archivos cuando se pide la raíz del mismo.
+
+* Modifica el mensaxe para el código de error `404`.
+
+* Copia el directorio `home/administrador/apuntes` en el `home` de un usuario administrador que deberás crear. Crea un alias para que este directorio sea accesible desde `http://<IP_MAQ_VIRT>/apuntes`.
+
+* Crea una redirección, de modo que cuando se haga una petición a `http://<IP_MAQ_VIRT>/portal`, se redirija a la pájina `http://edu.xunta.gal`
+
+* Modifica el puerto en el que escuchará el servidor Apache a `8080`
+
+
+### Segundo ejercicio
+
+TODO:
+
+## Pre-requisitos
+
+Como requisitos previos se asume que sabes virtualizar Ubuntu Server `16.05` y acceder a este sistema utilizando un terminal con una conexión SSH. Se asume que sabes configurar la red entre la máquina virtual y tu equipo para hacer posible dicha conexión.
+
+* Conexión a una máquina remota por terminal ssh.
+* Instalación de paquetes debian/ubuntu.
+* Manejo de un editor de texto plano en terminal.
+* Comandos básicos en linux.
+* Copiar fichero entre máquinas por terminal.
+
+## Lo que se pretende aprender de este ejercicio
+
+* Instalación y gestión de un servidor Web Apache2
+* Creación de `VirtualHosts`
+* Servir recursos
+* Crear alias y redirecciones
+* Sincronización entre procesos
+
+## Antes de ponerte a trabajar...
+
+### Haz un fork del repositorio original
+
+Haz un fork del repositorio original y **configúralo de forma privada** (la actividad propuesta es individual ;)
+Habilita las issues y **otorga permisos de escritura al profesor** en tu repo. 
+
+> **Muy importante**: el usuario del profesor en bitbucket se te indicará en clase. Asegúrate que es el correcto y que el profesor te ha facilitado (tiene varios).
+
+
+### Clona el repositorio en tu máquina de trabajo
+
+```
+git clone <url de tu fork>
+```
+
+### Crea tu rama (personal) de trabajo o release branch
+
+Crea tu propia rama de trabajo! Crea una nueva rama a partir de `master` que se llame como el nombre de tu usuario en el curso (este nombre de usuario se te facilitará en clase). Te recuerdo cómo:
+
+```
+git checkout -b <rb-usuario>
+```
+
+**Esta será tu *release branch* a partir de ahora.**
+
+La evolución de tu solución final (si no estás trabajando en equipo) deberá estar apuntada por esta rama. Puedes utilizar todas las ramas que quieras, pero **no trabajes en la master** y asegúrate, si tienes otras ramas que forman parte de tu solución, de combinarlas con tu rama con el nombre de tu usuario.
+
+**No modifiques** ningún fichero `README.md` ni `pom.xml`, ni ningún fichero de `src/test` en tu rama.
+
+
+### Crea tu rama de equipo (solo si se te indica en clase)
+
+Crea una rama para tu equipo! Si se te indica en clase que puedes trabajar en grupo, utiliza esta rama para integrar todo el trabajo tuyo y de tus compañeros. En este caso, la evolución de tu solución final (la tuya y la de tu equipo, será la misma), será la apuntada por esta rama.
+
+### Revisa si se han producido actualizaciones en las especificaciones.
+
+Cada vez que retomes tu trabajo asegúrate tener la última versión de las especificaciones. Para ello:
+
+1. (*Sólo la primera vez*) Añade como repo remoto el repo del profesor desde el que has creado tu fork.
+
+	`git remote add profesor <url-repoProfesor>`
+
+2. (C*ada vez que retomes trabajo*) Revisa novedades y obtenlas del repo del profesor
+
+	`git fetch profesor master`
+
+3. (*Cada vez que haya novedades*) Mezcla estas novedades con tu *release branch*. Si has seguido las indicaciones de este README no deberían producirse conflictos. Si se produjesen adviértelo al profesor.
+
+	```bash
+	# Asegúrate primero de estar en tu release branch
+	git checkout rb-usuario
+	
+	# Después mézclate en tu rama actual las novedades
+	git merge profesor/master
+	```
+
+## Documenta tu trabajo
+
+El repo debe contener una carpeta nombrada como `doc`. [Sigue las instrucciones](doc/README.md) de cómo documentar.
+
+## Cuándo termines tu trabajo... o eso crees...
+
+### Etiqueta tu versión
+
+Cuando tengas un revisión de tu código que consideres estable, etiquétala de la forma que te indique el [mecanismo de versionado](doc/README.md). Modifica tambien el [changelog](doc/changelog.md) indicando las novedades de la versión.
+Puedes hacer etiquetado de tu último commit de la siguiente manera:
+
+```
+# Si quieres hacer una etiqueta ligera (solo nombrar un commit
+git tag <etiqueta>
+
+# Si quieres hacer una etiqueta que contenga más información
+git tag -a <etiqueta> -m 'El mensaje'
+```
+
+Si quieres poner una etiqueta a un commit anterior, pon su checksum al final de las instrucciones anteriores.
+
+```
+git tag <etiqueta> <checksum>
+```
+
+Recuerda enviar tus tags a tus repos remotos de la siguiente manera:
+
+```
+git push <remoto> <tag>
+```
+
+Consulta esta [fuente](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Etiquetado) para más detalles.
+
+## Estrategia de ramificación
+
+Ten en cuenta que no todas las ramas serán facilitadas de inicio. Algunas se irán publicando, otras no.
+
+Rama					| Uso
+------------ 			| -------------
+`master`	 			| Evolución del enunciado del ejercicio
+`test`					| Evolución de la rama de tests.
+`remote\usuario` 	| Evolución de la solución de cada alumno
+`remote\teamA..B..C`| Evolución de la solución de cada equipo 
+`solucionX`			| Rama que representa una solución (puede derivar de master u otra rama)
+
+### Changelog de enunciado:
+
+Se irán etiquetando enunciados consolidados y entregados a alumnos. Se dará una explicación general de cada cambio:
+
+Tag				| Descripción
+------------ 	| -------------
+`enum-v1`		| Enunciado inicial
+
+
+### Snapshot actual del enunciado:
+
+```Shell
+              
+```
+
+## Contribution guidelines
+
+* Writing tests
+* Code review
+* Other guidelines
+
+## Who do I talk to?
+
+* Repo owner or admin
+* Other community or team contact
