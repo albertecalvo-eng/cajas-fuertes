@@ -36,7 +36,7 @@ En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
 
 * Copia el directorio `home/administrador/apuntes` en el `home` de un usuario administrador que deberás crear. Crea un alias para que este directorio sea accesible desde `http://<IP_MAQ_VIRT>/apuntes`.
 
-* Crea una redirección, de modo que cuando se haga una petición a `http://<IP_MAQ_VIRT>/portal`, se redirija a la pájina `http://edu.xunta.gal`
+* Crea una redirección, de modo que cuando se haga una petición a `http://<IP_MAQ_VIRT>/portal`, se redirija a la pájina `http://www.educacionyfp.gob.es/portada.html`
 
 * Modifica el puerto en el que escuchará el servidor Apache a `8080`
 
