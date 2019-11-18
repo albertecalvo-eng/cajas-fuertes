@@ -10,6 +10,8 @@ Instala un servidor Apache2 en una máquina virtual Ubuntu Server `16.05`. Copia
 
 ### Primer ejercicio
 
+Asegúrate que tienes cargado el fichero `apache2.conf` y `ports.conf` del repo en el entorno donde ejecutes apache2. Asegúrate que no tienes ningún `VirtualHost` habilitado, borrando todas las entradas de configuración de `etc/apache2/sites-avaliable`.
+
 En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
 
 ```
@@ -30,7 +32,7 @@ En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
 
 * Haz las modificaciones que sean necesarias para que en el directorio personal no se muestre el listado de archivos cuando se pide la raíz del mismo.
 
-* Modifica el mensaxe para el código de error `404`.
+* Modifica el mensaje para el código de error `404` y que textualmente indique esta frase `The resource you requested is not found`.
 
 * Copia el directorio `home/administrador/apuntes` en el `home` de un usuario administrador que deberás crear. Crea un alias para que este directorio sea accesible desde `http://<IP_MAQ_VIRT>/apuntes`.
 
@@ -38,10 +40,8 @@ En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
 
 * Modifica el puerto en el que escuchará el servidor Apache a `8080`
 
+* Realiza las peticiones que se indican en el fichero `curl/e01.sh`. Debes sustituir las líneas `TODO` por la instrucción adecuada.
 
-### Segundo ejercicio
-
-TODO:
 
 ## Pre-requisitos
 
