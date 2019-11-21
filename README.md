@@ -175,7 +175,28 @@ Tag				| Descripción
 ### Snapshot actual del enunciado:
 
 ```Shell
-              
+.
+├── README.md
+├── curl
+│   ├── e01.sh
+│   └── resultados
+├── etc
+│   └── apache2
+│       ├── apache2.conf
+│       ├── ports.conf
+│       └── sites-available
+├── home
+│   └── administrador
+│       └── apuntes
+│           └── file.pdf
+└── var
+    └── www
+        └── html
+            ├── index.html
+            ├── indice.html
+            └── personal
+                ├── alumnos.html
+                └── profesores.html          
 ```
 
 ## Contribution guidelines
