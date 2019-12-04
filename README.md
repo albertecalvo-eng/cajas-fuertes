@@ -110,13 +110,13 @@ Cada vez que retomes tu trabajo asegúrate tener la última versión de las espe
 
 3. (*Cada vez que haya novedades*) Mezcla estas novedades con tu *release branch*. Si has seguido las indicaciones de este README no deberían producirse conflictos. Si se produjesen adviértelo al profesor.
 
-	```bash
-	# Asegúrate primero de estar en tu release branch
-	git checkout rb-usuario
-	
-	# Después mézclate en tu rama actual las novedades
-	git merge profesor/master
-	```
+```bash
+# Asegúrate primero de estar en tu release branch
+git checkout rb-usuario
+
+# Después mézclate en tu rama actual las novedades
+git merge profesor/master
+```
 
 ## Documenta tu trabajo
 
