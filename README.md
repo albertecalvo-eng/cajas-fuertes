@@ -8,7 +8,7 @@ Este repo describe una serie de especificaciones para la administración y confi
 
 Instala un servidor Apache2 en una máquina virtual Ubuntu Server `16.05`. Copia los ficheros de este repo que necesites en tu máquina virtual según especificaciones. Copia los ficheros de tu máquina virtual conforme los vayas creando/modificando a este repo para que sea posible su comprobación.
 
-### Primer ejercicio
+### Primer ejercicio (Configuración de un servidor Web)
 
 Asegúrate que tienes cargado el fichero `apache2.conf` y `ports.conf` del repo en el entorno donde ejecutes apache2. Asegúrate que no tienes ningún `VirtualHost` habilitado, borrando todas las entradas de configuración de `etc/apache2/sites-avaliable`.
 
@@ -41,6 +41,47 @@ En el directorio `var/www/html`, tienes unos archivos que apache deberá servir:
 * Modifica el puerto en el que escuchará el servidor Apache a `8080`
 
 * Realiza las peticiones que se indican en el fichero `curl/e01.sh`. Debes sustituir las líneas `TODO` por la instrucción adecuada.
+
+### Segundo ejercicio (Control de acceso)
+
+En el directorio `var/www/html`, se han añadido una nueva carpeta privada donde los recursos serán servidos de acuerdo a una política de accesos:
+
+* María, es profesora y su username es `maria`.
+* Paco, es alumno y su username es `paco`.
+* Paco está incluído en el grupo de `alumnos`. María en el de `profesores`.
+* María y ningún otro debe acceder al recurso: `privado/maria.priv`.
+* Paco y ningún otro debe acceder al recurso: `privado/paco.priv`.
+* Alumnos y profesores podrán acceder a los recursos en: `privado/comun-alumnos/`.
+* Exclusivamente los profesores podrán acceder a los recursos en: `privado/comun-profesores/`.
+* El dominio de autenticación será `ies.net`.
+
+La autenticación será Digest para cualquier usuario. Las credenciales serán el para María y Paco: `mar1a` y `pac0` respectivamente.
+
+**Haz los cambios necesarios en los ficheros de configuración** de Apache para que esta política tenga efecto.
+
+
+### Tercer ejercicio (Virtual Hosts)
+
+Clona o descarga en el directorio `/home/administrador/git/` el [siguiente repositorio](https://github.com/designmodo/html-website-templates). Crea un `VirtualHost` para cada web o template que se encuentra en ese repo (son 4).
+
+* Desde cualquier interfaz el servidor apache debe responder a cualquier petición recibida por el puerto `8081` la Web: '*Animated Landing Page Website*'
+* Desde cualquier interfaz el servidor apache debe responder a cualquier petición recibida por el puerto `8082` la Web: '*One Page Portfolio Website*'
+* Desde cualquier interfaz el servidor apache debe responder a cualquier petición recibida por el puerto `8083` la Web: '*Horizontal Scroll One Page*'
+* Desde cualquier interfaz el servidor apache debe responder a cualquier petición recibida por el puerto `8084` la Web: '*Landing Page Website for App*'
+
+### Cuarto ejercicio (Certificados para HTTPs)
+
+Genera un certificado autofirmado indicando los datos siguientes:
+
+* Pais: España
+* Provincia: A Coruña
+* Localidad: Santiago de Compostela
+* Nombre de la organización: IES
+* FQDN: localhost
+* email: admin@localhost
+
+Establece una forma de conexión por HTTPs por el puerto `443` que sirva los rescursos de ejercicio anterior, concretamente para la web *Animated Landing Page Website*. El funcionamiento debe ser el mismo realizando las peticiones por el puerto `8081` y a mayores, deben ser servidos los recursos por el puerto `443` con el protocolo https.
+
 
 
 ## Pre-requisitos
@@ -110,13 +151,13 @@ Cada vez que retomes tu trabajo asegúrate tener la última versión de las espe
 
 3. (*Cada vez que haya novedades*) Mezcla estas novedades con tu *release branch*. Si has seguido las indicaciones de este README no deberían producirse conflictos. Si se produjesen adviértelo al profesor.
 
-```bash
-# Asegúrate primero de estar en tu release branch
-git checkout rb-usuario
-
-# Después mézclate en tu rama actual las novedades
-git merge profesor/master
-```
+	```bash
+	# Asegúrate primero de estar en tu release branch
+	git checkout rb-usuario
+	
+	# Después mézclate en tu rama actual las novedades
+	git merge profesor/master
+	```
 
 ## Documenta tu trabajo
 
@@ -196,7 +237,7 @@ Tag				| Descripción
             ├── indice.html
             └── personal
                 ├── alumnos.html
-                └── profesores.html          
+                └── profesores.html            
 ```
 
 ## Contribution guidelines
