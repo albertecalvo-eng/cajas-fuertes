@@ -226,18 +226,36 @@ Tag				| Descripción
 │       ├── apache2.conf
 │       ├── ports.conf
 │       └── sites-available
+│           ├── site01.conf
+│           ├── site02.conf
+│           ├── site03.conf
+│           └── site04.conf
 ├── home
 │   └── administrador
-│       └── apuntes
-│           └── file.pdf
+│       ├── apuntes
+│       │   └── file.pdf
+│       └── git
+│           └── webs
+│               ├── Animated\ Landing\ Page\ Website\ Template
+│               ├── Horizontal\ Scroll\ One\ Page\ Template\ Website
+│               ├── Landing\ Page\ Website\ for\ App
+│               ├── One\ Page\ Portfolio\ Website\ Template
+│               ├── README.md
+│               └── images
 └── var
     └── www
         └── html
             ├── index.html
             ├── indice.html
-            └── personal
-                ├── alumnos.html
-                └── profesores.html            
+            ├── personal
+            │   ├── alumnos.html
+            │   └── profesores.html
+            └── privado
+                ├── comun-alumnos
+                ├── comun-profesores
+                ├── maria.priv
+                └── paco.priv
+         
 ```
 
 ## Contribution guidelines
