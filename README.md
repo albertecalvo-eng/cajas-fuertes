@@ -59,6 +59,8 @@ La autenticación será Digest para cualquier usuario. Las credenciales serán e
 
 **Haz los cambios necesarios en los ficheros de configuración** de Apache para que esta política tenga efecto.
 
+* El fichero que contendrá las contraseñas de los usuarios deberá ser el siguiente: `/etc/apache2/contr_digest`
+* El fichero de grupos de usuarios deberá ser el siguiente: `/etc/apache2/groups`
 
 ### Tercer ejercicio (Virtual Hosts)
 
