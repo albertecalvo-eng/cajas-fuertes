@@ -84,6 +84,7 @@ Genera un certificado autofirmado indicando los datos siguientes:
 
 Establece una forma de conexión por HTTPs por el puerto `443` que sirva los rescursos de ejercicio anterior, concretamente para la web *Animated Landing Page Website*. El funcionamiento debe ser el mismo realizando las peticiones por el puerto `8081` y a mayores, deben ser servidos los recursos por el puerto `443` con el protocolo https.
 
+Debes almacenar tus certificados con la extensión `.crt`en este repositorio, en la ruta (relativa): `etc/ssl/certs/`
 
 
 ## Pre-requisitos
