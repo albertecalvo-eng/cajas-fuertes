@@ -28,5 +28,5 @@
 # TODO: Borra y responde en esta línea
 
 
-# 08 Debes alcacenar en el fichero en `./resultados/xunta.out` lo que retorna al pedirle el recurso en "http://localhost:8080/portal"
+# 08 Debes alcacenar en el fichero en `./resultados/mec.out` lo que retorna al pedirle el recurso en "http://localhost:8080/portal"
 # TODO: Borra y responde en esta línea
