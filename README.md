@@ -201,12 +201,13 @@ Ten en cuenta que no todas las ramas serán facilitadas de inicio. Algunas se ir
 Rama					| Uso
 ------------ 			| -------------
 `master`	 			| Evolución del enunciado del ejercicio
-`test`					| Evolución de la rama de tests.
+`test`					| Evolución de la rama de tests. Ejercicios: Primero, segunto, tercero y cuarto
+`test-repaso-ej5`		| Rama que contiene los tests además de los precedentes, continene el test de un Ejercicio Quinto que vale como repaso
 `remote\usuario` 	    | Evolución de la solución de cada alumno
 `remote\teamA..B..C`    | Evolución de la solución de cada equipo 
 `solucionX`			    | Rama que representa una solución (puede derivar de master u otra rama)
-`solucion`              | Rama solución Genérica Ejericicios: Primero, segunto, tercero y cuarto
-`solucion-repaso-ej5`   | Rama que contiene la solución de un Ejercicio Quinto que vale como repaso
+`solucion`              | Rama solución Genérica Ejercicios: Primero, segunto, tercero y cuarto
+`solucion-repaso-ej5`   | Rama que contiene la solución de además de los precedentes continene la solución de un Ejercicio Quinto que vale como repaso
 
 ### Changelog de enunciado:
 
