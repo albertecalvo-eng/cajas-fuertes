@@ -216,7 +216,7 @@ Se irán etiquetando enunciados consolidados y entregados a alumnos. Se dará un
 Tag				| Descripción
 ------------ 	| -------------
 `enum-v1`		| Enunciado inicial
-`enum-v2`       | Enunciado repaso -> Añadido Ejercicio Quinto
+`ex-2020-MAR-12`| Enunciado repaso -> Añadido Ejercicio Quinto
 
 
 ### Snapshot actual del enunciado:
