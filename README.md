@@ -202,9 +202,11 @@ Rama					| Uso
 ------------ 			| -------------
 `master`	 			| Evolución del enunciado del ejercicio
 `test`					| Evolución de la rama de tests.
-`remote\usuario` 	| Evolución de la solución de cada alumno
-`remote\teamA..B..C`| Evolución de la solución de cada equipo 
-`solucionX`			| Rama que representa una solución (puede derivar de master u otra rama)
+`remote\usuario` 	    | Evolución de la solución de cada alumno
+`remote\teamA..B..C`    | Evolución de la solución de cada equipo 
+`solucionX`			    | Rama que representa una solución (puede derivar de master u otra rama)
+`solucion`              | Rama solución Genérica Ejericicios: Primero, segunto, tercero y cuarto
+`solucion-repaso-ej5`   | Rama que contiene la solución de un Ejercicio Quinto que vale como repaso
 
 ### Changelog de enunciado:
 
@@ -213,6 +215,7 @@ Se irán etiquetando enunciados consolidados y entregados a alumnos. Se dará un
 Tag				| Descripción
 ------------ 	| -------------
 `enum-v1`		| Enunciado inicial
+`enum-v2`       | Enunciado repaso -> Añadido Ejercicio Quinto
 
 
 ### Snapshot actual del enunciado:
