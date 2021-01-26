@@ -6,7 +6,7 @@ Este repo describe una serie de especificaciones para la administración y confi
 
 ## Concreciones sobre especificaciones
 
-Instala un servidor Apache2 en una máquina virtual Ubuntu Server `16.05`. Copia los ficheros de este repo que necesites en tu máquina virtual según especificaciones. Copia los ficheros de tu máquina virtual conforme los vayas creando/modificando a este repo para que sea posible su comprobación.
+Instala un servidor Apache2 en una máquina virtual Ubuntu Server `16.05` o distribución alternativa. Copia los ficheros de este repo que necesites en tu máquina virtual según especificaciones. Copia los ficheros de tu máquina virtual conforme los vayas creando/modificando a este repo para que sea posible su comprobación.
 
 ### Primer ejercicio (Configuración de un servidor Web)
 
@@ -88,7 +88,7 @@ Debes almacenar tus certificados con la extensión `.crt` y las claves con exten
 
 ## Pre-requisitos
 
-Como requisitos previos se asume que sabes virtualizar Ubuntu Server `16.05` y acceder a este sistema utilizando un terminal con una conexión SSH. Se asume que sabes configurar la red entre la máquina virtual y tu equipo para hacer posible dicha conexión.
+Como requisitos previos se asume que sabes virtualizar Ubuntu Server `16.05`, superior o similar y acceder a este sistema utilizando un terminal con una conexión SSH. Se asume que sabes configurar la red entre la máquina virtual y tu equipo para hacer posible dicha conexión.
 
 * Conexión a una máquina remota por terminal ssh.
 * Instalación de paquetes debian/ubuntu.

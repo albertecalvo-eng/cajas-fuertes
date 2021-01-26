@@ -1,6 +1,6 @@
 # Documenta tu trabajo
 
-Debes documentar en el fichero [doc/Work.md](Work.md)
+Debes documentar en el fichero [doc/Work.md](Work.md). En este fichero realizarás una memoria de lo que has hecho. **NO documentes la solución al problema sino el proceso que has seguido para alcanzarla**.
 
 ## Instrucciones sobre cómo documentar
 
