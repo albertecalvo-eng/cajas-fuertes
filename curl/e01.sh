@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# Es una forma en Bash de extraer el directorio donde se encuenta el script actual. La almaceno en la variable path
 path=${0%/*}
 
 # 01 Debes almacenar en el fichero en `$path/resultados/index.out` lo que retorna al pedirle el recurso en "http://localhost:8080/index.html"
