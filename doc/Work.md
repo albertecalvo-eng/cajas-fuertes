@@ -1,7 +1,16 @@
+# To Do
+- Formatear el archivo Work.md
+- Revisar creación de usuarios (4.1.5)
+
 # HowTo
-Comando para levantar el server
-docker run -it -v "$PWD/etc/apache2/apache2.conf":/etc/apache2/apache2.conf -v "$PWD/etc/apache2/ports.conf":/etc/apache/ports.conf -p 8080:80 miapache:1 bash
+4.1.1 Comando para levantar el server
+    docker run -it -v "$PWD/etc/apache2/apache2.conf":/etc/apache2/apache2.conf -v "$PWD/etc/apache2/ports.conf":/etc/apache/ports.conf -p 8080:80 miapache:1 bash
 
-Página principal configurada con DirectoryIndex nombreDePágina
+4.1.2 Página principal configurada con DirectoryIndex nombreDePágina
+    https://httpd.apache.org/docs/2.4/mod/core.html#options
 
-Indexación configurada con -Indexex (todos o ninguna opcion tienen que llevar signo +/-)
+4.1.3 Indexación configurada con -Indexex (todos o ninguna opcion tienen que llevar signo +/-)
+    https://httpd.apache.org/docs/2.4/mod/mod_dir.html#directoryindex
+
+4.1.4 Añadido mensaje de 404 añadiendo la línea ErrorDocument 404 "mensaje"
+    https://httpd.apache.org/docs/2.4/mod/core.html#errordocument
