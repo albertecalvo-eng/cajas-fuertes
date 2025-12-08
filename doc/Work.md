@@ -15,4 +15,7 @@
     https://httpd.apache.org/docs/2.4/mod/core.html#errordocument
 
 4.1.5 Resuelto con un Alias y sus permisos en Directory
-
+    https://httpd.apache.org/docs/2.4/mod/mod_alias.html#alias
+    
+4.1.6 Resuelto con Redirect
+    https://httpd.apache.org/docs/2.4/mod/mod_alias.html#redirect
