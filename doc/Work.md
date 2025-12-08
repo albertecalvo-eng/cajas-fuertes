@@ -3,7 +3,7 @@
 
 # HowTo
 4.1.1 Comando para levantar el server
-    docker run -it -v "$PWD/etc/apache2/apache2.conf":/etc/apache2/apache2.conf -v "$PWD/etc/apache2/ports.conf":/etc/apache2/ports.conf -p 8000:80 -p 8080:8080 miapache:3 bash
+    docker run -it -v "$PWD/etc/apache2/apache2.conf":/etc/apache2/apache2.conf -v "$PWD/etc/apache2/ports.conf":/etc/apache2/ports.conf -v "$PWD/etc/apache2/contr_digest":/etc/apache2/contr_digest -v "$PWD/etc/apache2/groups":/etc/apache2/groups  -p 8000:80 -p 8080:8080 miapache:3 bash
 
 4.1.2 Página principal configurada con DirectoryIndex nombreDePágina
     https://httpd.apache.org/docs/2.4/mod/core.html#options
