@@ -8,7 +8,7 @@ services:
     volumes:
       - ./etc/apache2/apache2.conf:/etc/apache2/apache2.conf
       - ./etc/apache2/ports.conf:/etc/apache2/ports.conf
-      - ./var/www/html/:/var/www/html/
+      - ./Cajas:/var/www/html/
 
     entrypoint: ["/bin/sh", "-c"]
     command:
