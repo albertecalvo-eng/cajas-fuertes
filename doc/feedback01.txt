@@ -1,0 +1,26 @@
+[34m************** COMPROBANDO ACCESIBILIDAD AL SERVER **************[39m
+[32m[OK][39m Acceso correcto a http://localhost:8080/index.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/indice.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/personal/alumnos.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/personal/profesores.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/
+[32m[OK][39m Se esperaba el códido HTTP 403 en http://localhost:8080/personal/
+[32m[OK][39m Se esperaba el códido HTTP 404 en http://localhost:8080/xyz
+[32m[OK][39m Se esperaba la frase 'The resource you requested is not found' en http://localhost:8080/xyz
+[31m[FALLO][39m Se esperaba el códido HTTP 301 y se obtubo el código 403 en http://localhost:8080/apuntes
+[31m[FALLO][39m No se corresponde con lo esperado o no es posible acceder a http://localhost:8080/apuntes/file.pdf
+[32m[OK][39m Se esperaba el códido HTTP 302 en http://localhost:8080/portal
+[32m[OK][39m Se esperaba la frase '<title>Bienvenido a la Web del Ministerio de' en http://www.educacionyfp.gob.es/portada.html
+[32m[OK][39m Se esperaba la frase '<title>Bienvenido a la Web del Ministerio de' en http://localhost:8080/portal
+[34m************** COMPROBANDO curl **************[39m
+[32m[OK][39m Acceso correcto a http://localhost:8080/index.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/indice.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/personal/alumnos.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/personal/profesores.html
+[32m[OK][39m Acceso correcto a http://localhost:8080/
+[32m[OK][39m Acceso correcto a http://localhost:8080/xyz
+[32m[OK][39m Acceso correcto a http://localhost:8080/apuntes/file.pdf
+[31m[FALLO][39m Se esperaba la frase '<title>Bienvenido a la Web del Ministerio de' en ./test/../curl/resultados/mec.out
+
+
+[31mNo se han validado todos los test[39m

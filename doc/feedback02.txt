@@ -1,0 +1,18 @@
+[34m************** COMPROBANDO ACCESIBILIDAD AL SERVER **************[39m
+[31m[FALLO][39m Se esperaba el códido HTTP 401 y se obtubo el código 200 en http://localhost:8080/privado/
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/maria.priv
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/paco.priv
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-profesores/
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-alumnos/
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-profesores/
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-alumnos/alumnos.priv
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-profesores/profesores.priv
+[32m[OK][39m Se esperaba la frase 'Contenido de Maria' en resultado de la petición
+[32m[OK][39m Se esperaba la frase 'Contenido de Profesores' en resultado de la petición
+[31m[FALLO][39m Se esperaba la frase 'Contenido de Alumnos' en resultado de la petición
+[32m[OK][39m Se esperaba la frase 'Contenido de Paco' en resultado de la petición
+[32m[OK][39m Se esperaba la frase 'Contenido de Alumnos' en resultado de la petición
+[32m[OK][39m Se esperaba el códido HTTP 401 en http://localhost:8080/privado/comun-profesores/profesores.priv
+
+
+[31mNo se han validado todos los test[39m
