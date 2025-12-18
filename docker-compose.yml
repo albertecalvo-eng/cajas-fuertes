@@ -1,30 +1,16 @@
 services:
   apache:
-    image: miapache:5
+    image: miapache:1
     build: .
     container_name: miapache
     ports:
-      - "8000:80"
-      - "8080:8080"
-      - "8081:8081"
-      - "8082:8082"
-      - "8083:8083"
-      - "8084:8084"
+      - "80:80"
     volumes:
       - ./etc/apache2/apache2.conf:/etc/apache2/apache2.conf
       - ./etc/apache2/ports.conf:/etc/apache2/ports.conf
-      - ./etc/apache2/contr_digest:/etc/apache2/contr_digest
-      - ./etc/apache2/groups:/etc/apache2/groups
-      - ./etc/apache2/sites-available/site01.conf:/etc/apache2/sites-available/site01.conf
-      - ./etc/apache2/sites-available/site02.conf:/etc/apache2/sites-available/site02.conf
-      - ./etc/apache2/sites-available/site03.conf:/etc/apache2/sites-available/site03.conf
-      - ./etc/apache2/sites-available/site04.conf:/etc/apache2/sites-available/site04.conf
+      - ./var/www/html/:/var/www/html/
 
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
-        a2ensite site01.conf
-        a2ensite site02.conf
-        a2ensite site03.conf
-        a2ensite site04.conf
         exec apache2ctl -D FOREGROUND

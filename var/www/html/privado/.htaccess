@@ -1,7 +1,0 @@
-<Files "maria.priv">
-    Require user maria
-</Files>
-
-<Files "paco.priv">
-    Require user paco
-</Files>
