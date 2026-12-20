@@ -1,16 +1,15 @@
 services:
   apache:
-    image: miapache:1
-    build: .
+    image: httpd:latest
     container_name: miapache
     ports:
       - "80:80"
+      - "8081:8081"
     volumes:
-      - ./etc/apache2/apache2.conf:/etc/apache2/apache2.conf
-      - ./etc/apache2/ports.conf:/etc/apache2/ports.conf
-      - ./Cajas:/var/www/html/
+      - ./conf:/usr/local/apache2/conf/
+      - ./Cajas:/usr/local/apache2/htdocs/
 
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
-        exec apache2ctl -D FOREGROUND
+        exec httpd -D FOREGROUND
