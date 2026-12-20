@@ -5,8 +5,9 @@ body {
     align-items: center;
     height: 100vh;
     margin: 0;
-    background-color: #f0f0f0;
+    background-image: url("./fondo.jpg");
     font-family: Arial, sans-serif;
+    color: white;
 }
 
 .safe-container {
